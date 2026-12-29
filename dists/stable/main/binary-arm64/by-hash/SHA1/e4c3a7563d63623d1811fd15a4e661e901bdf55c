@@ -1,0 +1,40 @@
+Package: weather-widget
+Priority: optional
+Section: utils
+Installed-Size: 6232
+Maintainer: Weather Widget <guralVetal@users.noreply.github.com>
+Architecture: arm64
+Version: 1.2.0-1
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.10.0), libdbus-1-3 (>= 1.9.14), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.36.9), libglib2.0-0t64 (>= 2.66.0), libgtk-3-0t64 (>= 3.21.5), libjavascriptcoregtk-4.1-0, libsoup-3.0-0 (>= 3.0.3), libssl3t64 (>= 3.0.0), libwebkit2gtk-4.1-0 (>= 2.39.91), libayatana-appindicator3-1
+Recommends: gnome-keyring, geoclue-2.0, gnome-shell-extension-appindicator, weather-widget-archive-keyring
+Filename: pool/main/w/weather-widget/weather-widget_1.2.0-1_arm64.deb
+Size: 1867064
+MD5sum: fd724ca952e4068dd496dd29a71765cf
+SHA1: f05ad699f91f2b34f0b299f907f96a989e5859c5
+SHA256: 0e229fa3210a7e4e98f4ba68c1238558f75fd3058b2ee6528c79bf12c8be3c9d
+SHA512: 4002a36b310bb2e4478d7a08215d6dab8a0047f214f97f9d53fc81408e0e7bbde4c3b9cfd42559388cbde1a375f264f960fa931ee632db2d3dd2e05f8cdbb44f
+Description: floating weather widget for the desktop
+ Shows the weather now, for the next 48 hours and for 7 days. Has a small
+ card mode and a tray icon, and works on X11 and Wayland.
+ .
+ Needs your own OpenWeather API key.
+Homepage: https://guralvetal.github.io/weather-widget-apt
+
+Package: weather-widget-archive-keyring
+Priority: optional
+Section: misc
+Installed-Size: 12
+Maintainer: Weather Widget <guralVetal@users.noreply.github.com>
+Architecture: all
+Version: 1
+Filename: pool/main/w/weather-widget-archive-keyring/weather-widget-archive-keyring_1_all.deb
+Size: 2348
+MD5sum: 991771f579e2097ac9e99dbba4c5910b
+SHA1: c6dfdbdd0567801ab233244cdc54c904ca850307
+SHA256: b9a62dd768d3c6ad43a44e163327dbcecffae0b4ef171fa7bc2c05a356af8ee0
+SHA512: ab3d2cf977592b85d2953c0f195b3a7a2ed7c8bc32f0230ab69c2a7dca52886cb9bf626640798f2de2611dd35790e08ac5ac673d8fb6ed9816750a4d6de7a176
+Description: key of the Weather Widget package repository
+ The public key with which APT checks the packages of the Weather Widget.
+Homepage: https://guralvetal.github.io/weather-widget-apt
+Multi-Arch: foreign
+

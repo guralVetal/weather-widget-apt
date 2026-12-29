@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
 <title>Weather Widget for Ubuntu</title>
+<style>body{font:16px/1.5 system-ui;max-width:44rem;margin:3rem auto;padding:0 1rem;color-scheme:light dark}pre{overflow:auto;padding:1rem;border:1px solid #8886;border-radius:.5rem}</style>
 <h1>Weather Widget for Ubuntu</h1>
-<p>There are no packages here yet.</p>
+<p>APT repository for Ubuntu 24.04 and later, amd64 and arm64.</p>
+<pre>curl -fsSLO https://guralvetal.github.io/weather-widget-apt/install.sh
+less install.sh
+sudo sh install.sh</pre>
+<p>Updates then arrive with <code>sudo apt update &amp;&amp; sudo apt upgrade</code>.</p>
+<p>Fingerprint of the <a href="weather-widget-archive-keyring.asc">signing key</a>:<br><code>D62B 9308 473C CDBA 5B28 2FEF F692 B3C2 880F 9779 </code></p>
 </html>

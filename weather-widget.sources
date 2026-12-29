@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://guralvetal.github.io/weather-widget-apt/
+Suites: stable
+Components: main
+Architectures: amd64 arm64
+Signed-By: /usr/share/keyrings/weather-widget-archive-keyring.asc

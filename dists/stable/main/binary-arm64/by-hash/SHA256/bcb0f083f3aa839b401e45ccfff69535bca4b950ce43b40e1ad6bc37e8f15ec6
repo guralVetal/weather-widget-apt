@@ -1,0 +1,7 @@
+Origin: Weather Widget
+Label: Weather Widget
+Archive: stable
+Suite: stable
+Architecture: arm64
+Component: main
+Acquire-By-Hash: yes
